@@ -1,0 +1,44 @@
+{
+  "bin": {
+    "mcp-model-prices": "dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^3.25.0"
+  },
+  "description": "MCP server to look up official AI model API prices and estimate monthly token costs. Operated by YQI AI (yqiai.ai).",
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist",
+    "data",
+    "README.md"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai",
+    "llm",
+    "pricing",
+    "claude",
+    "gpt",
+    "gemini",
+    "api-cost"
+  ],
+  "license": "MIT",
+  "main": "dist/index.js",
+  "name": "mcp-model-prices",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "node test/smoke.mjs"
+  },
+  "type": "module",
+  "version": "0.1.0",
+  "mcpName": "ai.yqiai/model-prices"
+}

@@ -1,0 +1,1 @@
+{"$schema":"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json","description":"Look up official AI model API prices and estimate monthly token costs.","name":"ai.yqiai/model-prices","packages":[{"identifier":"mcp-model-prices","registryType":"npm","transport":{"type":"stdio"},"version":"0.1.0"}],"version":"0.1.0"}
